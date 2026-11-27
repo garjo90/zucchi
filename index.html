@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zucchi</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@500;600;700&display=swap">
 <style>
   :root{--crema:#F6F3EC;--negro:#111;--azul:#0047FF;--arena:#CBB8A7;--gris:#D9D6D1;--papel:#fff}
   *{box-sizing:border-box}
   html,body{margin:0;min-height:100%}
   body{background:var(--crema);color:var(--negro);font-family:"Fredoka","Arial Rounded MT Bold",sans-serif;
-    overflow-x:hidden;position:relative;
+    position:relative;min-height:100vh;min-height:100svh;overflow:hidden;overflow:clip;
     background-image:radial-gradient(var(--gris) 1.4px,transparent 1.6px);background-size:22px 22px;
-    padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(48px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+    padding:max(28px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(200px,calc(170px + env(safe-area-inset-bottom))) max(20px,env(safe-area-inset-left))}
   main{position:relative;z-index:1;width:100%;max-width:420px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
 
   /* Tarjeta arena: el "cuadro" donde vive el perro */
@@ -41,7 +41,14 @@
   .instagram{background:var(--papel);color:var(--negro)}
 
   /* Z de la marca asomando en la esquina */
-  .z{position:fixed;right:-56px;bottom:-56px;width:200px;height:auto;transform:rotate(-14deg);z-index:0;opacity:.95;pointer-events:none}
+  .z{position:absolute;right:-56px;bottom:-56px;width:200px;height:auto;transform:rotate(-14deg);z-index:0;opacity:.95;pointer-events:none}
+
+  /* Paquetes cartoon asomando abajo a la izquierda */
+  .paquetes{position:absolute;left:-10px;bottom:-44px;display:flex;align-items:flex-end;z-index:0;pointer-events:none}
+  .pack{width:108px;height:auto;margin-right:-30px;overflow:visible;filter:drop-shadow(3px 4px 0 rgba(17,17,17,.18))}
+  .pack-tres{transform:rotate(-13deg) translateY(6px)}
+  .pack-melCer{transform:rotate(5deg) translateY(-14px);position:relative;z-index:1}
+  .pack-iraniSup{transform:rotate(16deg) translateY(10px)}
 
   @media (prefers-reduced-motion:reduce){.perro{animation:none}.boton{transition:none}}
 </style>
@@ -68,6 +75,114 @@
     </a>
   </nav>
 </main>
+<div class="paquetes">
+<svg class="pack pack-tres" viewBox="0 0 240 392" aria-hidden="true">
+ <defs><pattern id="hk1" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#16130F" stroke-width="1.2" opacity=".55"/></pattern>
+ <clipPath id="k1"><path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z"/></clipPath>
+ <linearGradient id="gk1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".09"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+ <ellipse cx="120" cy="384" rx="96" ry="8" fill="#000" opacity=".10"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="#FFFCF4"/>
+ <g clip-path="url(#k1)">
+  
+ <ellipse cx="108" cy="96" rx="36" ry="37.44" fill="#EDBF4E" stroke="#16130F" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <ellipse cx="108" cy="96" rx="32.76" ry="34.199999999999996" fill="none" stroke="#C9952E" stroke-width="1.1"/>
+ <path d="M108 109.67999999999999 C101.088 103.4592 86.4 92.5728 86.4 82.464 C86.4 73.9104 94.176 70.0224 98.928 70.0224 C104.112 70.0224 108 73.52159999999999 108 78.576 C108 73.52159999999999 111.888 70.0224 117.072 70.0224 C121.824 70.0224 129.6 73.9104 129.6 82.464 C129.6 92.5728 114.912 103.4592 108 109.67999999999999Z" fill="#E8A79C"/>
+ <path d="M108 107.73599999999999 C101.7792 102.13728 88.56 92.33952 88.56 83.24159999999999 C88.56 75.54335999999999 95.5584 72.04415999999999 99.8352 72.04415999999999 C104.5008 72.04415999999999 108 75.19344 108 79.74239999999999 C108 75.19344 111.4992 72.04415999999999 116.1648 72.04415999999999 C120.4416 72.04415999999999 127.44 75.54335999999999 127.44 83.24159999999999 C127.44 92.33952 114.2208 102.13728 108 107.73599999999999Z" fill="#A8323E"/>
+ <path d="M99.72 88.08 C97.416 86.0064 92.52 82.3776 92.52 79.008 C92.52 76.15679999999999 95.112 74.8608 96.696 74.8608 C98.42399999999999 74.8608 99.72 76.0272 99.72 77.71199999999999 C99.72 76.0272 101.016 74.8608 102.744 74.8608 C104.328 74.8608 106.92 76.15679999999999 106.92 79.008 C106.92 82.3776 102.024 86.0064 99.72 88.08Z" fill="#EDBF4E"/><path d="M116.28 88.08 C113.976 86.0064 109.08 82.3776 109.08 79.008 C109.08 76.15679999999999 111.672 74.8608 113.256 74.8608 C114.984 74.8608 116.28 76.0272 116.28 77.71199999999999 C116.28 76.0272 117.57600000000001 74.8608 119.304 74.8608 C120.888 74.8608 123.48 76.15679999999999 123.48 79.008 C123.48 82.3776 118.584 86.0064 116.28 88.08Z" fill="#EDBF4E"/><path d="M108 101.76 C105.696 99.6864 100.8 96.05760000000001 100.8 92.688 C100.8 89.8368 103.392 88.5408 104.976 88.5408 C106.704 88.5408 108 89.7072 108 91.392 C108 89.7072 109.296 88.5408 111.024 88.5408 C112.608 88.5408 115.2 89.8368 115.2 92.688 C115.2 96.05760000000001 110.304 99.6864 108 101.76Z" fill="#EDBF4E"/>
+ <defs><path id="a0" d="M79.2 97.8 A27.36 28.8 0 0 0 136.8 97.8"/></defs>
+ <text font-family="Fredoka" font-weight="600" font-size="11.52" fill="#8E2633"><textPath href="#a0" startOffset="50%" text-anchor="middle">3corações</textPath></text>
+ <circle cx="143.28" cy="70.08" r="2.5200000000000005" fill="#9a9a9a"/>
+  <text x="108" y="166" font-family="Fredoka" font-weight="400" font-size="31" fill="#6E2B2B" text-anchor="middle">Gourmet</text>
+  <text x="108" y="180" font-family="Inter" font-weight="700" font-size="7.5" fill="#6E2B2B" text-anchor="middle" letter-spacing="1.5">100% ARÁBICA</text>
+  <rect x="58" y="187" width="100" height="18" rx="3" fill="#86C84A" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text x="108" y="199.5" font-family="Inter" font-weight="700" font-size="8.5" fill="#16130F" text-anchor="middle" letter-spacing=".6">CERRADO MINEIRO</text>
+  <g fill="none" stroke="#8E3B3B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M50 262 Q66 234 90 254 Q68 274 50 262Z M60 256 L84 256"/><path d="M62 290 Q76 264 100 278 Q82 298 62 290Z M70 284 L94 280"/>
+   <path d="M88 232 Q100 250 96 296"/><circle cx="98" cy="236" r="4.5"/><circle cx="106" cy="242" r="4.5"/><circle cx="99" cy="247" r="4.5"/></g>
+  <path d="M130 224 Q140 214 150 224 L148 230 L132 230Z" fill="#D9AB62" stroke="#16130F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="140" cy="238" r="7.5" fill="#B07A4C" stroke="#16130F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M130 248 L150 248 L157 296 L124 296Z" fill="#F2A72E" stroke="#16130F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M150 254 Q160 244 164 230" fill="none" stroke="#16130F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="165" cy="228" r="3" fill="#8E3B3B"/>
+  <path d="M20 304 Q80 282 130 300 Q170 314 220 294 V400 H20Z" fill="#1AA0A0" stroke="#16130F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M20 298 Q80 276 130 294 Q170 308 220 288" fill="none" stroke="#86C84A" stroke-width="7" stroke-linecap="round"/>
+  <text x="110" y="336" font-family="Inter" font-weight="700" font-size="11" fill="#fff" text-anchor="middle" >250g</text><text x="110" y="348" font-family="Inter" font-weight="700" font-size="6.5" fill="#fff" text-anchor="middle" letter-spacing=".6">CAFÉ TORRADO E MOÍDO</text>
+  <path d="M176 33 Q189 190 194 363 L240 380 L240 20 Z" fill="#1AA0A0" opacity="1"/>
+  <path d="M176 33 Q189 190 194 363 L240 380 L240 20 Z" fill="#000" opacity=".14"/>
+  <path d="M20 30 H230 V96 H20Z" fill="url(#gk1)"/>
+  <path d="M60 60 Q66 66 86 62 M150 58 Q160 66 172 60" stroke="#16130F" stroke-width="1.6" fill="none" opacity=".35" stroke-linecap="round"/>
+  <path d="M48 120 Q44 200 46 290" stroke="#fff" stroke-width="7" opacity=".28" fill="none" stroke-linecap="round"/>
+ </g>
+ <path d="M176 33 Q189 190 194 363" fill="none" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="none" stroke="#16130F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 L56 27 L60 33.4 L64 27 L68 32.9 L72 27 L76 32.4 L80 27 L84 32 L88 27 L92 31.6 L96 27 L100 31.3 L104 27 L108 31.1 L112 27 L116 31 L120 27 L124 31 L128 27 L132 31.1 L136 27 L140 31.3 L144 27 L148 31.6 L152 27 L156 32 L160 27 L164 32.4 L168 27 L172 32.9 L176 27 L180 33.4 L184 27 L188 34 Q120 30 52 34Z" fill="#FFFCF4" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="#FFFCF4" stroke="#16130F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="url(#hk1)"/></svg>
+<svg class="pack pack-melCer" viewBox="0 0 240 392" aria-hidden="true">
+ <defs><pattern id="hk2" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#16130F" stroke-width="1.2" opacity=".55"/></pattern>
+ <clipPath id="k2"><path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z"/></clipPath>
+ <linearGradient id="gk2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".09"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+ <ellipse cx="120" cy="384" rx="96" ry="8" fill="#000" opacity=".10"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="#FFFCF4"/>
+ <g clip-path="url(#k2)">
+ 
+ <path d="M30 46 V380 H41 V46Z" fill="#E06A2C"/>
+ <g transform="translate(58,58) scale(0.11313131313131314)">
+ <path d="M45.801074 28.269628H944.13768V582.74662l-6.16057-2.51028c-137.36439-53.16394-286.59391-82.5999-442.89714-82.5999-156.29869 0-305.75848 29.43596-443.118331 82.82563l-6.160565 2.28455V28.269628" fill="#fff" stroke="#16130F" stroke-width="28.285714285714285" stroke-linejoin="round"/>
+ <path d="M69.529063 548.74611c132.800967-48.14793 276.095657-74.38619 425.550907-74.38619 149.45979 0 292.52875 26.23826 425.32518 74.38619V52.002155H69.529063V548.74611" fill="#C4192F"/><path d="M833.69896 241.84876c5.9337 0 14.37428.91314 14.37428-7.53084 0-6.39197-5.24743-7.07484-10.26799-7.07484h-11.63826v14.60568h7.53197zm19.39484 22.81825h-5.9303l-11.86853-18.94223h-9.12798v18.94223h-5.2463v-41.07422h18.02456c10.9554 0 14.60455 4.10743 14.60455 10.95086 0 7.98798-5.70343 10.95426-12.77714 11.18113l12.32114 18.94223zm12.5514-20.53938c0-17.79769-13.00854-31.94169-30.80737-31.94169-18.02342 0-31.25769 14.144-31.25769 31.94169 0 18.02456 13.23427 32.17311 31.25769 32.17311 17.79883 0 30.80737-14.14855 30.80737-32.17311zm-67.76963 0c0-20.30797 16.42855-36.73652 36.96226-36.73652 20.30911 0 36.74107 16.42855 36.74107 36.73652 0 20.30911-16.43196 36.9668-36.74107 36.9668-20.53371 0-36.96226-16.65769-36.96226-36.9668zm-80.08962 109.52558c-1.14341-9.35371 8.21371-18.02342 15.28855-21.90398 9.81085-5.24743 19.62057-2.05428 19.62057 5.02056-.22574 5.01943-9.12685 16.88342-19.39484 20.99084-6.3863 2.51028-14.83028 2.51028-15.51428-4.10742zm-259.89397-33.31197c-11.63826 10.95085-27.61308 24.41539-27.61308 24.41539s1.14341-14.1474 15.74455-31.4891c8.21371-9.35825 19.16797-13.46567 23.04512-12.09426 5.9337 2.27888-5.9303 14.14741-11.17659 19.16797zm167.25295-113.633c-23.95826 22.35771-44.0405 45.40737-78.26675 72.79018 11.86853-22.13652 39.01994-56.59303 62.74793-79.18102 18.71197-18.02456 33.54338-25.32853 36.05366-22.13084 2.96742 3.65028-13.004 21.44797-20.53484 28.52168zm57.50164 14.14854c-31.26337 37.87653-67.08563 103.81761-67.08563 103.81761s-4.79029 1.59714-12.0954 3.19315c-10.26685 2.28455 3.65029 10.49826 1.59715 17.34623-3.41888 13.004-5.01603 15.51428-7.75658 24.86799-1.82287 6.84798 13.00741 8.67085 15.51769 2.51028 12.54799-29.66282 18.93883-39.2468 18.93883-39.2468s38.55827-27.38281 56.58736-39.24681c-5.93369 11.864-20.76511 34.45652-20.76511 34.45652s-4.10742.22686-12.32113 1.37027c-2.28341.22687-4.10628 4.79029-3.65028 5.47316 4.56456 6.39084 7.53084 7.98798 5.02056 13.46568-4.10629 8.67084-4.56343 13.004-9.12685 24.18512-4.10742 10.03999 15.51428 7.98684 19.62057-1.59714 10.49825-25.78113 15.06168-31.25883 15.06168-31.25883l23.72799-5.25083s-4.10629 3.64915-8.43944 9.81425c-6.84798 10.03659-10.72399 25.78227 8.43944 30.57143 11.63826 3.19768 26.01254-5.2463 34.68338-11.864-4.56456 12.77827 1.60055 24.18967 12.32454 29.43596 22.58911 10.95539 58.8685-20.30798 68.22676-33.76911-13.69141 7.0737-37.88107 20.76511-52.71248 21.22225-4.33316 0-8.44398-1.14455-10.49826-3.65483-1.82174-2.73601-2.27888-5.24629-2.04861-8.67084.90974-18.48057 25.78227-46.32051 29.43142-50.19653 2.28455-3.88056-1.82287-9.58399-10.26685-5.4777-5.93484 2.96742-10.26799 7.30057-10.26799 7.30057s-6.84797-6.84343-16.65769-7.5263c-11.40686-.68741-22.36225 4.55889-29.20568 9.81085 0 0-18.9377 3.65028-29.66169 4.78916 24.18512-48.14339 58.41024-85.79305 62.29079-92.40962 1.37028-2.28455 2.73715-5.4777-.68741-5.93484-4.33315-.45713-9.80971.45714-13.46 3.65029-17.11142 14.37881-40.61708 47.23365-40.61708 47.23365s-36.04912 24.18513-53.39081 35.59652c19.16456-36.50966 38.33367-69.13876 66.39935-105.41815 1.37027-2.05428 2.51028-3.42456.91314-3.65029-2.74055-.68287-10.04112.91314-12.0954 1.59601-6.84684 2.96741-11.17999 7.53197-15.97028 13.46567zm-73.47192 66.17248c-5.0251-9.13252-17.5731-5.48223-23.96394 7.30057-3.41888 7.07371-1.82287 15.74002 6.39084 16.88343 11.40799 1.824 22.58912-15.51769 17.5731-24.184zM338.55101 143.50431c-51.1108 54.53422-101.99473 117.96502-145.34783 180.25694-18.02456 25.55881-36.96226 57.0445-49.28792 80.09416-.68287 1.59601 3.42341 4.10629 5.25083 1.36574 35.82225-50.88394 69.82276-97.43131 105.41475-142.38155 25.55994-32.17197 67.99876-81.23416 97.89185-109.98271-15.06168 23.73252-47.69079 81.91703-70.73591 120.7067-21.90511 37.19366-47.23365 80.31649-50.20106 88.0776-1.82288 5.02056 5.70796 13.23427 11.18112 6.6177 20.99085-25.78567 33.99938-42.44449 52.02394-64.80674 13.23427-16.19715 44.0405-49.51366 60.69933-63.4308-5.02056 9.58398-28.75309 44.0405-42.67023 70.27877-8.44511 16.42742-26.24281 47.00338-26.46967 51.34107-.456 4.10742 6.38743 13.68687 11.18112 10.26799 18.93884-20.07771 71.87592-76.89648 95.83531-97.88845-27.38281 34.68225-56.5885 91.49648-54.07822 109.06844.91427 5.70456 5.47316 23.27199 26.46854 18.25596 18.4817-4.33769 50.88053-31.26337 50.88053-31.26337 2.05768 4.3377 10.04112 9.58399 15.97482 9.35712 16.65883-.456 34.68339-13.0074 60.69479-30.11882-6.61657 18.48169-11.18113 28.97541-9.80972 34.22624.9086 4.10743 3.42342 7.75771 10.94972 7.75771 1.82742 0 7.30057 0 23.73253-10.04112 11.864-7.75771 36.96226-25.32513 41.98282-28.97995-4.56342 8.44511-13.004 20.53937-11.63713 24.18966 2.05315 5.70343 13.00741 4.33315 19.16797-1.37027 3.19315-2.73715 6.39084-9.35372 12.0954-20.07771 6.15943-12.0954 10.49259-23.73253 6.15943-26.69994-6.61657-4.10742-18.9377 2.05314-31.71937 10.26685-20.76057 13.46567-43.12282 32.86051-46.54738 29.21022-7.53084.45714 21.67939-48.60505 21.67939-48.60505 53.16394-50.19653 92.18388-78.03535 117.96615-108.15531 3.88056-4.56342 16.65769-18.48056 27.15141-34.90798 4.56342-7.30511 5.70796-10.72399 6.6211-15.97595.90974-4.79029-4.56342-5.70343-7.76111-6.84344-9.58398-3.19315-35.36511 8.67085-49.05652 18.4817-24.64226 17.57196-36.73653 27.60854-56.5885 52.02394-20.76511 25.32853-30.34909 38.78967-54.76449 86.70732-.90974 1.82628-20.53484 18.02797-30.80283 25.32854-11.63713 8.21371-41.75595 31.4891-49.51366 22.59252 16.42742-12.09426 43.12283-32.63364 54.99136-48.83079 6.84343-9.58399 8.21371-17.11483 1.59714-20.99652-8.67084-4.78915-26.46967-2.96174-46.32051 8.90225-18.93883 11.40686-31.49023 33.31198-35.59652 58.41478-.45714 2.05314-37.64967 32.85597-46.77765 28.97428-5.24629-2.27887-1.36574-17.79315 22.81939-61.60339 23.72685-43.35309 57.27477-88.99073 60.69479-94.01129 6.84683-10.49826-5.24743-10.26799-10.03772-9.58512-2.28342.45713-19.85084 13.00854-31.26337 22.13652-21.90512 18.9377-52.02394 48.37365-67.31135 64.5708 18.25483-31.0331 32.6291-52.70794 44.03596-72.55878 16.20169-28.74855 32.40337-49.05766 24.87253-52.48108-11.18112-2.96741-24.64113 10.72399-44.4931 30.57597-17.57196 17.56742-42.21422 44.26736-55.21709 55.90449 11.40686-15.51882 31.48456-47.69079 46.54625-72.78905 28.97882-47.69079 47.23365-82.14276 42.89709-85.79759-10.49372-9.353712-34.45198 11.86853-55.4485 34.23079" fill="#fff"/></g>
+ <text x="112" y="150" font-family="Inter" font-weight="700" font-size="12" fill="#16130F" text-anchor="middle" letter-spacing="1.5">REGIÕES</text><text x="112" y="165" font-family="Inter" font-weight="700" font-size="12" fill="#16130F" text-anchor="middle" letter-spacing="1.5">BRASILEIRAS</text>
+ <rect x="62" y="174" width="100" height="21" rx="2" fill="#E06A2C" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><text x="112" y="189.5" font-family="Inter" font-weight="700" font-size="10.5" fill="#fff" text-anchor="middle" letter-spacing="1">CERRADO</text>
+ <text x="112" y="213" font-family="Inter" font-weight="700" font-size="8.5" fill="#16130F" text-anchor="middle" letter-spacing="1.3">CAFÉ GOURMET</text><text x="112" y="225" font-family="Inter" font-weight="700" font-size="7.5" fill="#16130F" text-anchor="middle" font-weight="500">100% Arábica</text>
+ <g stroke="#16130F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="102" cy="250" rx="11" ry="7.5" fill="#6B4226" transform="rotate(-15 102 250)"/><ellipse cx="123" cy="254" rx="11" ry="7.5" fill="#6B4226" transform="rotate(12 123 254)"/></g>
+ <path d="M98 247 Q102 253 106 250 M119 251 Q123 258 127 254" stroke="#2c1a0e" stroke-width="1.8" fill="none"/>
+ <path d="M30 306 Q64 282 96 300 Q128 318 160 294 Q186 278 220 292 V400 H30Z" fill="#E06A2C" stroke="#16130F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M30 332 Q76 314 116 332 Q156 348 220 324 V400 H30Z" fill="#9E3F14" opacity=".45"/>
+ <path d="M66 304 v-10 h6 v-6 h6 v6 h4 v10 M134 300 v-14 l5 -6 l5 6 v14" fill="none" stroke="#fff" stroke-width="1.6" opacity=".75"/>
+ <text x="112" y="338" font-family="Inter" font-weight="700" font-size="7" fill="#fff" text-anchor="middle" letter-spacing=".8">CAFÉ TORRADO E MOÍDO</text><text x="112" y="351" font-family="Inter" font-weight="700" font-size="10" fill="#fff" text-anchor="middle" >250 g</text>
+  <path d="M176 33 Q189 190 194 363 L240 380 L240 20 Z" fill="#000" opacity="0.1"/>
+  
+  <path d="M20 30 H230 V96 H20Z" fill="url(#gk2)"/>
+  <path d="M60 60 Q66 66 86 62 M150 58 Q160 66 172 60" stroke="#16130F" stroke-width="1.6" fill="none" opacity=".35" stroke-linecap="round"/>
+  <path d="M48 120 Q44 200 46 290" stroke="#fff" stroke-width="7" opacity=".28" fill="none" stroke-linecap="round"/>
+ </g>
+ <path d="M176 33 Q189 190 194 363" fill="none" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="none" stroke="#16130F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 L56 27 L60 33.4 L64 27 L68 32.9 L72 27 L76 32.4 L80 27 L84 32 L88 27 L92 31.6 L96 27 L100 31.3 L104 27 L108 31.1 L112 27 L116 31 L120 27 L124 31 L128 27 L132 31.1 L136 27 L140 31.3 L144 27 L148 31.6 L152 27 L156 32 L160 27 L164 32.4 L168 27 L172 32.9 L176 27 L180 33.4 L184 27 L188 34 Q120 30 52 34Z" fill="#FFFCF4" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="#FFFCF4" stroke="#16130F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="url(#hk2)"/></svg>
+<svg class="pack pack-iraniSup" viewBox="0 0 240 392" aria-hidden="true">
+ <defs><pattern id="hk3" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#16130F" stroke-width="1.2" opacity=".55"/></pattern>
+ <clipPath id="k3"><path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z"/></clipPath>
+ <linearGradient id="gk3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".09"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+ <ellipse cx="120" cy="384" rx="96" ry="8" fill="#000" opacity=".10"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="#4A352C"/>
+ <g clip-path="url(#k3)">
+ <path d="M-200 20 L180 400 M180 20 L-200 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-178 20 L202 400 M202 20 L-178 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-156 20 L224 400 M224 20 L-156 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-134 20 L246 400 M246 20 L-134 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-112 20 L268 400 M268 20 L-112 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-90 20 L290 400 M290 20 L-90 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-68 20 L312 400 M312 20 L-68 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-46 20 L334 400 M334 20 L-46 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-24 20 L356 400 M356 20 L-24 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M-2 20 L378 400 M378 20 L-2 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M20 20 L400 400 M400 20 L20 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M42 20 L422 400 M422 20 L42 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M64 20 L444 400 M444 20 L64 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M86 20 L466 400 M466 20 L86 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M108 20 L488 400 M488 20 L108 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M130 20 L510 400 M510 20 L130 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M152 20 L532 400 M532 20 L152 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M174 20 L554 400 M554 20 L174 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M196 20 L576 400 M576 20 L196 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M218 20 L598 400 M598 20 L218 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M240 20 L620 400 M620 20 L240 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M262 20 L642 400 M642 20 L262 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/><path d="M284 20 L664 400 M664 20 L284 400" stroke="rgba(255,255,255,.07)" stroke-width="1"/>
+ <rect x="150" y="34" width="26" height="40" fill="#C9A86A"/><path d="M150 34 V74 H176" fill="none" stroke="#16130F" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><text x="163" y="62" font-family="Inter" font-weight="700" font-size="6" fill="#16130F" text-anchor="middle" font-weight="600">MOÍDO</text>
+ <g transform="translate(58,96) scale(1.04)" fill="none" stroke="#D9B877" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M44 4 q-4 5 0 9 q4 5 0 9 M52 2 q-4 5 0 9 q4 5 0 9" stroke-width="1.6"/>
+ <path d="M30 24 H68 Q68 46 49 48 Q30 46 30 24Z" stroke-width="2.4"/>
+ <path d="M68 28 q9 0 8 8 q-1 7 -10 6" stroke-width="2.2"/>
+ <path d="M36 30 L49 22 L62 30 M38 30 V42 M44 30 V44 M54 30 V44 M60 30 V42" stroke-width="1.6"/>
+ <path d="M4 56 Q20 48 30 54 M96 56 Q80 48 70 54" stroke-width="1.6"/>
+ <path d="M14 52 H86 V64 H14Z" fill="#3A2922" stroke-width="1.6"/></g>
+ <text x="110" y="159.96" font-family="Fredoka" font-weight="700" font-size="10.92" fill="#D9B877" text-anchor="middle" letter-spacing="0.624">DONA IRANI</text>
+ <text x="110" y="170.88" font-family="Inter" font-weight="600" font-size="4.4719999999999995" fill="#D9B877" text-anchor="middle" letter-spacing="0.8320000000000001">PURO CAFÉ ARÁBICA</text>
+ <circle cx="110" cy="198" r="14" fill="#D9B877" stroke="#16130F" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M102 196 h12 q0 7 -6 7 q-6 0 -6 -7 M114 197 q4 0 3 3 q-1 2 -4 2" fill="none" stroke="#3A2922" stroke-width="1.6"/>
+ <text x="110" y="236" font-family="Inter" font-weight="700" font-size="13" fill="#D9B877" text-anchor="middle" letter-spacing="2">SUPERIOR</text>
+ <text x="110" y="250" font-family="Inter" font-weight="700" font-size="7" fill="#D9B877" text-anchor="middle" font-weight="500" letter-spacing="1">100% ARÁBICA</text>
+ <text x="110" y="318" font-family="Inter" font-weight="700" font-size="12" fill="#D9B877" text-anchor="middle" letter-spacing="2.5">TORRA MÉDIA</text>
+ <text x="110" y="340" font-family="Inter" font-weight="700" font-size="12" fill="#D9B877" text-anchor="middle" >250 g</text>
+  <path d="M176 33 Q189 190 194 363 L240 380 L240 20 Z" fill="#B8935A" opacity="1"/>
+  <path d="M176 33 Q189 190 194 363 L240 380 L240 20 Z" fill="#000" opacity=".14"/>
+  <path d="M20 30 H230 V96 H20Z" fill="url(#gk3)"/>
+  <path d="M60 60 Q66 66 86 62 M150 58 Q160 66 172 60" stroke="#16130F" stroke-width="1.6" fill="none" opacity=".35" stroke-linecap="round"/>
+  <path d="M48 120 Q44 200 46 290" stroke="#fff" stroke-width="7" opacity=".28" fill="none" stroke-linecap="round"/>
+ </g>
+ <path d="M176 33 Q189 190 194 363" fill="none" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 Q120 30 188 34 Q203 190 208 360 Q120 368 32 360 Q37 190 52 34 Z" fill="none" stroke="#16130F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M52 34 L56 27 L60 33.4 L64 27 L68 32.9 L72 27 L76 32.4 L80 27 L84 32 L88 27 L92 31.6 L96 27 L100 31.3 L104 27 L108 31.1 L112 27 L116 31 L120 27 L124 31 L128 27 L132 31.1 L136 27 L140 31.3 L144 27 L148 31.6 L152 27 L156 32 L160 27 L164 32.4 L168 27 L172 32.9 L176 27 L180 33.4 L184 27 L188 34 Q120 30 52 34Z" fill="#4A352C" stroke="#16130F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="#4A352C" stroke="#16130F" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+ <path d="M34 360 Q120 368 206 360 L208 374 Q120 382 32 374 Z" fill="url(#hk3)"/></svg>
+</div>
 <img class="z" src="img/z.png" alt="" width="360" height="360">
 </body>
 </html>
